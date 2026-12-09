@@ -26,6 +26,8 @@ public class BioBuzzOpMode extends OpMode {
         rotate = gamepad1.right_stick_x;
         intakeSpin = 1;
 
+        // The drive command happens down in the if statements so,
+        // remove this drive command:
         drive.drive(forward,strafe,rotate);
 
         telemetry.addLine("Press A to reset Yaw");
